@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "posts/analyse-abc-gestion-stocks/index.html",
+    "href": "posts/analyse-abc-gestion-stocks/index.html",
+    "title": "Analyse ABC : Priorisez vos stocks pour réduire vos coûts",
+    "section": "",
+    "text": "La gestion des stocks est l’un des leviers les plus puissants pour améliorer la performance d’une supply chain. Pourtant, beaucoup d’entreprises traitent tous leurs produits de la même façon — une erreur coûteuse.\nL’analyse ABC repose sur le principe de Pareto : 20% de vos produits représentent 80% de votre chiffre d’affaires. L’enjeu est d’identifier ces produits et d’adapter votre stratégie de gestion en conséquence."
+  },
+  {
+    "objectID": "posts/analyse-abc-gestion-stocks/index.html#introduction",
+    "href": "posts/analyse-abc-gestion-stocks/index.html#introduction",
+    "title": "Analyse ABC : Priorisez vos stocks pour réduire vos coûts",
+    "section": "",
+    "text": "La gestion des stocks est l’un des leviers les plus puissants pour améliorer la performance d’une supply chain. Pourtant, beaucoup d’entreprises traitent tous leurs produits de la même façon — une erreur coûteuse.\nL’analyse ABC repose sur le principe de Pareto : 20% de vos produits représentent 80% de votre chiffre d’affaires. L’enjeu est d’identifier ces produits et d’adapter votre stratégie de gestion en conséquence."
+  },
+  {
+    "objectID": "posts/analyse-abc-gestion-stocks/index.html#les-3-catégories-abc",
+    "href": "posts/analyse-abc-gestion-stocks/index.html#les-3-catégories-abc",
+    "title": "Analyse ABC : Priorisez vos stocks pour réduire vos coûts",
+    "section": "Les 3 catégories ABC",
+    "text": "Les 3 catégories ABC\n\n\n\n\n\n\n\n\n\nCatégorie\n% Produits\n% CA\nStratégie\n\n\n\n\nA\n~20%\n~80%\nSuivi quotidien, stock de sécurité élevé\n\n\nB\n~30%\n~15%\nSuivi hebdomadaire, réapprovisionnement régulier\n\n\nC\n~50%\n~5%\nCommandes groupées, stock minimal"
+  },
+  {
+    "objectID": "posts/analyse-abc-gestion-stocks/index.html#implémentation-python",
+    "href": "posts/analyse-abc-gestion-stocks/index.html#implémentation-python",
+    "title": "Analyse ABC : Priorisez vos stocks pour réduire vos coûts",
+    "section": "Implémentation Python",
+    "text": "Implémentation Python\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n# Exemple de données\ndata = {\n    'produit': ['P001', 'P002', 'P003', 'P004', 'P005'],\n    'ca_annuel': [150000, 80000, 45000, 20000, 5000]\n}\ndf = pd.DataFrame(data)\n\n# Calcul ABC\ndf = df.sort_values('ca_annuel', ascending=False)\ndf['ca_cumul'] = df['ca_annuel'].cumsum()\ndf['ca_pct_cumul'] = df['ca_cumul'] / df['ca_annuel'].sum() * 100\n\ndef categorie_abc(pct):\n    if pct &lt;= 80:\n        return 'A'\n    elif pct &lt;= 95:\n        return 'B'\n    else:\n        return 'C'\n\ndf['categorie'] = df['ca_pct_cumul'].apply(categorie_abc)\nprint(df)"
+  },
+  {
+    "objectID": "posts/analyse-abc-gestion-stocks/index.html#conclusion",
+    "href": "posts/analyse-abc-gestion-stocks/index.html#conclusion",
+    "title": "Analyse ABC : Priorisez vos stocks pour réduire vos coûts",
+    "section": "Conclusion",
+    "text": "Conclusion\nL’analyse ABC est simple à mettre en place mais extrêmement puissante. Elle permet de concentrer vos ressources (temps, budget, attention) sur les produits qui en valent vraiment la peine.\nDans le prochain article, nous verrons comment combiner l’analyse ABC-XYZ pour intégrer la variabilité de la demande dans votre segmentation.\n\nDes questions ? Retrouvez l’application interactive associée à cet article ou contactez-moi sur LinkedIn."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "MBarak OURO-AKONDO",
+    "section": "",
+    "text": "Passionné de Supply Chain, de data et d’optimisation des opérations. Sur SCVision, je partage des analyses approfondies, des études de cas réels et des applications interactives pour mieux comprendre et piloter les chaînes d’approvisionnement."
+  },
+  {
+    "objectID": "about.html#à-propos",
+    "href": "about.html#à-propos",
+    "title": "MBarak OURO-AKONDO",
+    "section": "",
+    "text": "Passionné de Supply Chain, de data et d’optimisation des opérations. Sur SCVision, je partage des analyses approfondies, des études de cas réels et des applications interactives pour mieux comprendre et piloter les chaînes d’approvisionnement."
+  },
+  {
+    "objectID": "about.html#sujets-couverts",
+    "href": "about.html#sujets-couverts",
+    "title": "MBarak OURO-AKONDO",
+    "section": "Sujets couverts",
+    "text": "Sujets couverts\n\nOptimisation logistique & gestion des stocks\nPrévision de la demande & planification\nData analyse appliquée à la Supply Chain\nÉtudes de cas & retours d’expérience"
+  },
+  {
+    "objectID": "about.html#outils-technologies",
+    "href": "about.html#outils-technologies",
+    "title": "MBarak OURO-AKONDO",
+    "section": "Outils & Technologies",
+    "text": "Outils & Technologies\nPython · Pandas · Plotly · Power BI · Excel · Streamlit"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "SCVision",
+    "section": "",
+    "text": "Trier par\n      Ordre par défaut\n      \n        Titre\n      \n      \n        Date - Le plus ancien\n      \n      \n        Date - Le plus récent\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nAnalyse ABC : Priorisez vos stocks pour réduire vos coûts\n\n\nComment segmenter votre portefeuille produits pour concentrer vos efforts là où ça compte vraiment\n\n\n\nStocks\n\nPython\n\nOptimisation\n\n\n\n\n\n\n18 avr. 2026\n\n2 min.\n\n\n\n\nAucun article correspondant"
+  }
+]

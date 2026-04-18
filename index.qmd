@@ -1,0 +1,19 @@
+---
+title: "SCVision"
+subtitle: "Supply Chain — Analyses, Études de cas & Applications Data"
+description: "Par MBarak OURO-AKONDO"
+listing:
+  contents: posts
+  feed: true
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  fields: [image, date, title, subtitle, categories, reading-time]
+  image-height: 200px
+  image-placeholder: images/placeholder.png
+page-layout: full
+title-block-banner: true
+title-block-banner-color: white
+---

@@ -1,0 +1,68 @@
+project:
+  type: website
+
+website:
+  title: "SCVision"
+  description: "Analyses Supply Chain, études de cas et applications data par MBarak OURO-AKONDO. Optimisation logistique, prévision de la demande, gestion des stocks."
+  site-url: https://scvision.io
+  favicon: images/favicon.ico
+  open-graph:
+    title: "SCVision — Supply Chain Intelligence"
+    description: "Analyses Supply Chain, études de cas et applications data. Optimisation logistique, prévision de la demande, gestion des stocks."
+    image: images/og-banner.png
+    locale: fr_FR
+    site-name: "SCVision"
+  twitter-card:
+    title: "SCVision — Supply Chain Intelligence"
+    description: "Analyses Supply Chain, études de cas et applications data."
+    image: images/og-banner.png
+    card-style: summary_large_image
+  google-analytics: ""
+  navbar:
+    logo: images/logo.png
+    logo-alt: "SCVision"
+    left:
+      - text: "Accueil"
+        href: index.qmd
+      - text: "Catégories"
+        menu:
+          - text: "Gestion des stocks"
+            href: "index.qmd#category=Stocks"
+          - text: "Prévision de la demande"
+            href: "index.qmd#category=Prévision"
+          - text: "Optimisation logistique"
+            href: "index.qmd#category=Logistique"
+          - text: "Études de cas"
+            href: "index.qmd#category=Étude de cas"
+          - text: "Applications interactives"
+            href: "index.qmd#category=Application"
+      - text: "À propos"
+        href: about.qmd
+    right:
+      - icon: linkedin
+        href: https://linkedin.com
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 **SCVision** · MBarak OURO-AKONDO"
+    right:
+      - text: "À propos"
+        href: about.qmd
+      - text: "LinkedIn"
+        href: https://linkedin.com
+  search:
+    location: navbar
+    type: overlay
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    lang: fr
+    link-external-icon: true
+    link-external-newwindow: true

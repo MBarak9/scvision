@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(quarto --version)",
+      "Bash(quarto create *)",
+      "Bash(quarto preview *)",
+      "Bash(git config *)"
+    ]
+  }
+}

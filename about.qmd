@@ -1,0 +1,31 @@
+---
+title: "MBarak OURO-AKONDO"
+image: images/profile.jpg
+about:
+  template: trestles
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com
+    - icon: github
+      text: Github
+      href: https://github.com
+    - icon: envelope
+      text: Email
+      href: mailto:adurrak132@gmail.com
+---
+
+## À propos
+
+Passionné de Supply Chain, de data et d'optimisation des opérations. Sur **SCVision**, je partage des analyses approfondies, des études de cas réels et des applications interactives pour mieux comprendre et piloter les chaînes d'approvisionnement.
+
+## Sujets couverts
+
+- Optimisation logistique & gestion des stocks
+- Prévision de la demande & planification
+- Data analyse appliquée à la Supply Chain
+- Études de cas & retours d'expérience
+
+## Outils & Technologies
+
+Python · Pandas · Plotly · Power BI · Excel · Streamlit

@@ -1,0 +1,65 @@
+---
+title: "Analyse ABC : Priorisez vos stocks pour réduire vos coûts"
+subtitle: "Comment segmenter votre portefeuille produits pour concentrer vos efforts là où ça compte vraiment"
+description: "Segmentez vos produits pour concentrer vos efforts là où ça compte."
+date: "2026-04-18"
+categories: [Stocks, Python, Optimisation]
+image: cover.jpg
+image-alt: "Graphique d'analyse ABC des stocks"
+keywords: [analyse ABC, gestion des stocks, supply chain, Python, optimisation, Pareto]
+draft: false
+---
+
+## Introduction
+
+La gestion des stocks est l'un des leviers les plus puissants pour améliorer la performance d'une supply chain. Pourtant, beaucoup d'entreprises traitent tous leurs produits de la même façon — une erreur coûteuse.
+
+L'**analyse ABC** repose sur le principe de Pareto : **20% de vos produits représentent 80% de votre chiffre d'affaires**. L'enjeu est d'identifier ces produits et d'adapter votre stratégie de gestion en conséquence.
+
+## Les 3 catégories ABC
+
+| Catégorie | % Produits | % CA | Stratégie |
+|-----------|-----------|------|-----------|
+| **A** | ~20% | ~80% | Suivi quotidien, stock de sécurité élevé |
+| **B** | ~30% | ~15% | Suivi hebdomadaire, réapprovisionnement régulier |
+| **C** | ~50% | ~5%  | Commandes groupées, stock minimal |
+
+## Implémentation Python
+
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Exemple de données
+data = {
+    'produit': ['P001', 'P002', 'P003', 'P004', 'P005'],
+    'ca_annuel': [150000, 80000, 45000, 20000, 5000]
+}
+df = pd.DataFrame(data)
+
+# Calcul ABC
+df = df.sort_values('ca_annuel', ascending=False)
+df['ca_cumul'] = df['ca_annuel'].cumsum()
+df['ca_pct_cumul'] = df['ca_cumul'] / df['ca_annuel'].sum() * 100
+
+def categorie_abc(pct):
+    if pct <= 80:
+        return 'A'
+    elif pct <= 95:
+        return 'B'
+    else:
+        return 'C'
+
+df['categorie'] = df['ca_pct_cumul'].apply(categorie_abc)
+print(df)
+```
+
+## Conclusion
+
+L'analyse ABC est simple à mettre en place mais extrêmement puissante. Elle permet de concentrer vos ressources (temps, budget, attention) sur les produits qui en valent vraiment la peine.
+
+Dans le prochain article, nous verrons comment combiner l'analyse **ABC-XYZ** pour intégrer la variabilité de la demande dans votre segmentation.
+
+---
+
+*Des questions ? Retrouvez l'application interactive associée à cet article ou contactez-moi sur [LinkedIn](https://linkedin.com).*

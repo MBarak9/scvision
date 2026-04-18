@@ -1,0 +1,177 @@
+/* ================================================
+   SCVision — Styles
+   ================================================ */
+
+/* --- Navbar --- */
+.navbar {
+  border-bottom: 2px solid #2c7be5;
+  padding: 0.8rem 1.5rem;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  color: #2c7be5 !important;
+}
+
+/* --- Hero Banner --- */
+.title-block-banner {
+  background: linear-gradient(135deg, #0d1b2a 0%, #1b3a6b 60%, #2c7be5 100%);
+  padding: 4rem 2rem;
+}
+
+.title-block-banner .title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: white !important;
+  letter-spacing: -1px;
+}
+
+.title-block-banner .subtitle,
+.title-block-banner .description {
+  font-size: 1.15rem;
+  color: #a8c8ff !important;
+  max-width: 600px;
+}
+
+/* --- Article Cards --- */
+.quarto-listing-default .list-item {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 0rem;
+  margin-bottom: 1.8rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.quarto-listing-default .list-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(44, 123, 229, 0.18);
+  border-color: #2c7be5;
+}
+
+.quarto-listing-default .list-item .thumbnail {
+  object-fit: cover;
+  width: 100%;
+  height: 200px;
+}
+
+/* --- Category Badges --- */
+.quarto-category {
+  background-color: #ebf4ff !important;
+  color: #2c7be5 !important;
+  border: 1px solid #bfdbfe !important;
+  border-radius: 20px !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  padding: 3px 12px !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* --- Typography --- */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #2d3748;
+  line-height: 1.8;
+  font-size: 1.02rem;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+  color: #1a202c;
+  line-height: 1.3;
+}
+
+h2 {
+  border-bottom: 2px solid #ebf4ff;
+  padding-bottom: 0.4rem;
+  margin-top: 2rem;
+}
+
+/* --- Article content --- */
+.quarto-title-block .quarto-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+/* --- Code blocks --- */
+pre {
+  border-radius: 10px;
+  border-left: 4px solid #2c7be5;
+  font-size: 0.9rem;
+}
+
+/* --- Tables --- */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.5rem 0;
+}
+
+th {
+  background-color: #1b3a6b;
+  color: white;
+  padding: 0.75rem 1rem;
+}
+
+td {
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tr:hover td {
+  background-color: #f0f7ff;
+}
+
+/* --- Callout boxes --- */
+.callout {
+  border-radius: 10px;
+  border-left-width: 5px;
+}
+
+/* --- Links --- */
+a {
+  color: #2c7be5;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #1a5bbf;
+  text-decoration: underline;
+}
+
+/* --- Footer --- */
+.nav-footer {
+  background-color: #0d1b2a;
+  color: #718096;
+  padding: 1.8rem 2rem;
+  font-size: 0.88rem;
+  border-top: 2px solid #1b3a6b;
+}
+
+.nav-footer a {
+  color: #a8c8ff;
+}
+
+/* --- Reading time & date --- */
+.listing-date,
+.listing-reading-time {
+  font-size: 0.82rem;
+  color: #718096;
+}
+
+/* --- Search --- */
+#quarto-search .aa-Form {
+  border-radius: 8px;
+  border: 1px solid #2c7be5;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .title-block-banner .title {
+    font-size: 2.2rem;
+  }
+}

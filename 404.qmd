@@ -1,0 +1,12 @@
+---
+title: "Page introuvable"
+description: "Cette page n'existe pas."
+page-layout: full
+title-block-banner: true
+---
+
+## 404 — Page introuvable
+
+Cette page n'existe pas ou a été déplacée.
+
+[← Retour à l'accueil](index.qmd)
